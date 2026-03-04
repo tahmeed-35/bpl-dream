@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 95,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 180000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Shakib_Al_Hasan_2018.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 90,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 150000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tamim_Iqbal_2018.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 88,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 130000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mahmudullah_Riyad.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "rating": 94,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 200000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Babar_Azam_2019.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Mohammad Rizwan",
+    "country": "Pakistan",
+    "role": "Wicket-Keeper",
+    "rating": 92,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 170000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mohammad_Rizwan.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "rating": 96,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 220000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kane_Williamson_2019.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Bowler",
+    "rating": 91,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 160000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Trent_Boult_2019.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 89,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 140000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Mustafizur_Rahman_2018.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Mashrafe Mortaza",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 87,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 120000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mashrafe_Mortaza.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Litton Das",
+    "country": "Bangladesh",
+    "role": "Wicket-Keeper",
+    "rating": 89,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 140000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Litton_Das.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 86,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 110000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Taskin_Ahmed.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Shaheen Shah Afridi",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "rating": 93,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 210000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Shaheen_Afridi.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Imad Wasim",
+    "country": "Pakistan",
+    "role": "All-Rounder",
+    "rating": 88,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 150000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Imad_Wasim.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Colin Munro",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "rating": 90,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 165000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Colin_Munro.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Mohammad Nabi",
+    "country": "Afghanistan",
+    "role": "All-Rounder",
+    "rating": 91,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 175000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mohammad_Nabi.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Andre Russell",
+    "country": "West Indies",
+    "role": "All-Rounder",
+    "rating": 94,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 230000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Andre_Russell.jpg"
+  }
+]
